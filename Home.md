@@ -1,6 +1,6 @@
 ## 大家的Java博客OPEN-API文档
 
-### 1.通用规则
+### 通用规则
 
 **传参方式：**
 
@@ -32,6 +32,9 @@ username=zuoxiaolong&password=123456
 
  > code为200代表调用成功，否则代表调用发生错误。错误码的具体说明请参考[错误码说明](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/error_code)。
 
-### 2.用户相关
+### 接口文档
 
-**2.1** [用户注册接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_register)
+#### 1.用户相关
+
+**1.1** [用户注册接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_register)
+**1.2** [用户登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login)
