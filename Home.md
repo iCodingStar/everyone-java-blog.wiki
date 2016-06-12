@@ -3,7 +3,9 @@
 ### 1.通用规则
 
 **传参方式：**
- > 如接口文档内无特殊说明，则统一采用URL传参，比如username=zuoxiaolong&password=123456
+ > 如接口文档内无特殊说明，则统一采用URL传参，比如：
+
+ > username=zuoxiaolong&password=123456
 
 **用户登录管理：**
  > [用户注册接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_register)和[用户登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login)都会返回token，请将token进行管理，并在调用API时，添加一个header名称为“token”，值为[用户注册接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_register)和[用户登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login)返回的token值。
