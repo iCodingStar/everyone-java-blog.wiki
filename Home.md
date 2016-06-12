@@ -4,7 +4,17 @@
 
 **地址格式：**
 
- > 为了方便，本文档所有地址将省略 "schema://host:port/" 这一部分。
+ > 为了方便，本文档所有地址将省略 "schema://host:port/" 这一部分。例如原地址为：
+
+```
+http://www.zuoxiaolong.com/example.html
+```
+
+ > 那么在本文档中将会简写成如下形式：
+
+```
+/example.html
+```
 
 **传参方式：**
 
