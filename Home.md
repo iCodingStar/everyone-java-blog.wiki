@@ -34,9 +34,7 @@ username=zuoxiaolong&password=123456
 
 ### 接口文档
 
-|  dasa   |  dasda  |
-|  :---:  |  :---:  |
-
-**1.1** [用户注册接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_register)
-
-**1.2** [用户登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login)
+| 接口名称 |  接口描述 | 接口地址 |
+|  :---:  |  :---:  |  :---:  |
+|  用户注册接口  |  注册一个用户  |  https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_register  |
+|  用户登录接口  |  用户登录  |  https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login  |
