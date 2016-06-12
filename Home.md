@@ -1,4 +1,4 @@
-## 大家的Java博客OPEN-API文档。
+## 大家的Java博客OPEN-API文档
 
 ### 1.用户相关
 
