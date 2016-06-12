@@ -37,4 +37,5 @@ username=zuoxiaolong&password=123456
 #### 1.用户相关
 
 **1.1** [用户注册接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_register)
+
 **1.2** [用户登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login)
