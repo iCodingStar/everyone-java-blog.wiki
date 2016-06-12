@@ -13,7 +13,9 @@
 
 **返回值统一格式：**
  > 为保持API清晰，服务端采用统一的数据返回格式，形式为JSON。如下
+
  > {"code":200,"message":"操作成功","data":该值根据接口返回值决定}
+
  > code为200代表调用成功，否则代表调用发生错误。错误码的具体说明请参考[错误码说明](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/error_code)。
 
 ### 2.用户相关
