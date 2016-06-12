@@ -9,7 +9,12 @@
  > [用户注册接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_register)和[用户登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login)都会返回token，请将token进行管理，并在调用API时，添加一个header名称为“token”，值为[用户注册接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_register)和[用户登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login)返回的token值。
 
 **用户token更新：**
- > 出于安全考虑，用户的token将拥有一定有效期，在调用API时，每次服务端都会设置一个header名称为“token”的头部，其值则为最新的token值。这个值并不是一定会变化，但客户端需要每次请求都将服务器header中返回的token值进行管理，才可以保持用户一直处于登录状态。
+ > 出于安全考虑，用户的token将拥有一定有效期，在调用API时，每次服务端都会设置一个header名称为“token”的头部，其值则为最新的token值。这     个值并不是一定会变化，但客户端需要每次请求都将服务器header中返回的token值进行管理，才可以保持用户一直处于登录状态。
+
+**返回值统一格式：**
+ > 为保持API清晰，服务端采用统一的数据返回格式，形式为JSON。如下
+ > {"code":200,"message":"操作成功","data":该值根据接口返回值决定}
+ > code为200代表调用成功，否则代表调用发生错误。错误码的具体说明请参考[错误码说明](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/error_code)。
 
 ### 2.用户相关
 
