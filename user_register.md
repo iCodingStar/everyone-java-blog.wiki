@@ -16,7 +16,7 @@
 **请求示例：**
 
 ```
-curl -v '/WebUser/Register?username=zuoxiaolong&password=123456'
+curl -d 'username=zuoxiaolong&password=123456' '/WebUser/Register'
 ```
 
 **返回值说明：**
