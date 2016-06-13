@@ -32,9 +32,7 @@ username=zuoxiaolong&password=123456
 
 **用户token更新：**
 
- > 出于安全考虑，用户的token将拥有一定有效期，在调用API时，每次服务端都会设置一个header名称为“token”的头部，其值则为最新的token值。
- 
- > 这个header中的token值并不是一定会变化，但客户端需要每次请求都将服务器header中返回的token值进行管理，才可以保持用户一直处于登录状态。
+ > 出于安全考虑，移动端在用户每次启动应用时，应调用[用户token登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login_with_token)登录。该接口会更新token值，并且在返回值中返回token，移动端应当在此时更新本地token。
 
 **返回值统一格式：**
 
