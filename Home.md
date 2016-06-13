@@ -32,7 +32,7 @@ username=zuoxiaolong&password=123456
 
 **用户token更新：**
 
- > 出于安全考虑，移动端在用户每次启动应用时，应调用[用户token登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login_with_token)登录。该接口会更新token值，并且在返回值中返回token，移动端应当在此时更新本地token。
+ > 出于安全考虑，移动端在用户每次启动应用时，应调用[用户token登录接口](https://github.com/EveryoneJavaBlog/everyone-java-blog/wiki/user_login_with_token)登录。该接口会更新token值，并且在返回值中返回token，移动端应当在此时更新本地token。若token长期未使用，最长30天将会失效。
 
 **返回值统一格式：**
 
